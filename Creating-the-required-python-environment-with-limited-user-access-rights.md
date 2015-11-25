@@ -1,0 +1,1 @@
+It appears to be common place to have a rather locked down computer. The 
