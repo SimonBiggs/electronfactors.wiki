@@ -71,6 +71,8 @@ To open Spyder write and run:
 
     spyder
 
-A standalone python script demonstrating use of the electronfactors package can be downloaded by right clicking on the following file and going "Save as". Save the file within "My Documents" to be able to access it within Spyder.
+A standalone python script demonstrating use of the electronfactors package can be downloaded by right clicking on the following file and going "Save link as". Save the file within "My Documents" to be able to access it within Spyder.
  
  > [Spline modelling electron insert factors using routine measurements.py](https://raw.githubusercontent.com/SimonBiggs/electronfactors/master/Spline%20modelling%20electron%20insert%20factors%20standalone%20example.py)
+
+Then within Spyder open the python script and then run it with the default options.
