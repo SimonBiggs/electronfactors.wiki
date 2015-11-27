@@ -7,7 +7,7 @@ Install Anaconda
  * Make sure to install for "Just Me" -- doesn't need administrator privileges.
  * Install Anaconda within "My Documents"
    * For example your destination folder might read "C:\Users\username\Documents\Anaconda"
- * Make sure "Add Anaconda to my PATH environment variable" and "Register Anaconda as my default Python 3.5" are ticked.
+ * No need to make sure that "Add Anaconda to my PATH environment variable" and "Register Anaconda as my default Python 3.5" are ticked if these cause issues during the install. We will manually add Anaconda to the MobaXterm path variable whenever the user types `bash` (see below).
 
 ## Installing and setting up a terminal shell for use with Anaconda
 Download MobaXterm portable edition from [mobaxterm.mobatek.net/download-home-edition.html](http://mobaxterm.mobatek.net/download-home-edition.html).
