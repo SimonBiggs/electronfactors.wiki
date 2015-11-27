@@ -59,3 +59,18 @@ A standalone notebook demonstrating use of the electronfactors package can be do
 If you download that file and drop it into "My Documents" you should be able to access it from the jupyter browser window.
 
 
+## Running within Spyder
+
+Open MobaXterm, and press the button "Start local terminal".
+
+Write and run:
+
+    bash
+
+To open Spyder write and run:
+
+    spyder
+
+A standalone python script demonstrating use of the electronfactors package can be downloaded by right clicking on the following file and going "Save as". Save the file within "My Documents" to be able to access it within Spyder.
+ 
+ > [Spline modelling electron insert factors using routine measurements.py](https://raw.githubusercontent.com/SimonBiggs/electronfactors/master/Spline%20modelling%20electron%20insert%20factors%20standalone%20example.py)
