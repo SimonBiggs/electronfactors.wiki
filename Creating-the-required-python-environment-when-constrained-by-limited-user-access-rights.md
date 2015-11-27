@@ -41,7 +41,7 @@ To install the required packages run within the MobaXterm terminal the following
     pip install Shapely-1.5.13-cp35-none-win_amd64.whl descartes electronfactors --proxy=http://username:password@proxy.emailaddresstag:8080
 
 
-## Running the jupyter notebook
+## Running within the Jupyter Notebook
 Open MobaXterm, and press the button "Start local terminal".
 
 Write and run:
